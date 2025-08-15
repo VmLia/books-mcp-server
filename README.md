@@ -1,4 +1,5 @@
 ## Get the Project and Initialize
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/VmLia/books-mcp-server)](https://archestra.ai/mcp-catalog/vmlia__books-mcp-server)
 ```
 git clone https://github.com/VmLia/books-mcp-server.git
 cd books-mcp-server
