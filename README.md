@@ -61,3 +61,8 @@ main.py
   }
 }
 ```
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/vmlia-books-mcp-server).
+
